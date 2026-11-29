@@ -1,3 +1,4 @@
+<!doctype html><html lang='en'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width, initial-scale=1'><link rel='manifest' href='manifest.webmanifest'><meta name='theme-color' content='#1f6fd0'><link rel='icon' type='image/png' href='icons/favicon-32.png'><link rel='apple-touch-icon' href='icons/apple-touch-icon.png'><meta name='mobile-web-app-capable' content='yes'><meta name='apple-mobile-web-app-capable' content='yes'><meta name='apple-mobile-web-app-title' content='Weinstein'><meta name='apple-mobile-web-app-status-bar-style' content='default'>
 <title>Weinstein Live Signals</title><meta name='claude:viewport-fit-sides' content='cover'><link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600;700&display=swap'><style>
 /* layout: one column, 1120px; forest tables scroll in their own wrappers; signals are cards in a wrapping grid */
 :root{--bg:#f6f7f9;--surface:#ffffff;--fg:#11151b;--muted:#566170;--line:#dde2e8;--accent:#1f6fd0;
@@ -106,3 +107,4 @@ function apply(){document.querySelectorAll('.card').forEach(c=>{c.hidden=box.che
   document.querySelectorAll('[data-count]').forEach(e=>{const n=[...e.parentElement.parentElement.querySelectorAll('.card')].filter(c=>!c.hidden).length;e.textContent=n});}
 box.addEventListener('change',apply);
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');</script>
