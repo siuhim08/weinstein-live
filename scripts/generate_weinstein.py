@@ -370,23 +370,57 @@ def _parse_v8_chart(payload: dict[str, Any], is_hourly: bool = False) -> pd.Data
     closes = quotes.get("close") or []
     vols = quotes.get("volume") or []
 
+    rmp = meta.get("regularMarketPrice")
+    rmt = meta.get("regularMarketTime")
+    rmt_date = (
+        datetime.fromtimestamp(int(rmt) + gmtoffset, tz=timezone.utc).date()
+        if rmt is not None
+        else None
+    )
+    reg_end = ((meta.get("currentTradingPeriod") or {}).get("regular") or {}).get("end")
+    session_closed = reg_end is not None and int(time.time()) >= int(reg_end)
+
     n = min(len(timestamps), len(closes))
     rows = []
     for i in range(n):
+        dt_local = datetime.fromtimestamp(int(timestamps[i]) + gmtoffset, tz=timezone.utc)
         c = closes[i]
+        o = opens[i] if i < len(opens) else None
+        h = highs[i] if i < len(highs) else None
+        l = lows[i] if i < len(lows) else None
+        v = vols[i] if i < len(vols) else None
+
+        # Yahoo sometimes leaves quote.close null for hours after regular close while meta holds the completed close.
+        if (
+            (c is None or not np.isfinite(c) or c <= 0)
+            and not is_hourly
+            and i == n - 1
+            and session_closed
+            and rmt_date == dt_local.date()
+            and rmp is not None
+            and np.isfinite(rmp)
+            and float(rmp) > 0
+        ):
+            c = float(rmp)
+            if h is None and meta.get("regularMarketDayHigh") is not None:
+                h = meta["regularMarketDayHigh"]
+            if l is None and meta.get("regularMarketDayLow") is not None:
+                l = meta["regularMarketDayLow"]
+            if v is None and meta.get("regularMarketVolume") is not None:
+                v = meta["regularMarketVolume"]
+
         if c is None or not np.isfinite(c) or c <= 0:
             continue
-        o = opens[i] if i < len(opens) and opens[i] is not None else c
-        h = highs[i] if i < len(highs) and highs[i] is not None else c
-        l = lows[i] if i < len(lows) and lows[i] is not None else c
-        v = vols[i] if i < len(vols) and vols[i] is not None else 0.0
+        o = o if o is not None and np.isfinite(o) else c
+        h = h if h is not None and np.isfinite(h) else c
+        l = l if l is not None and np.isfinite(l) else c
+        v = v if v is not None and np.isfinite(v) else 0.0
         if not is_hourly and adj_list and i < len(adj_list) and adj_list[i] is not None and np.isfinite(adj_list[i]):
             adj = float(adj_list[i])
             factor = adj / float(c)
             o, h, l, c = float(o) * factor, float(h) * factor, float(l) * factor, adj
         else:
             o, h, l, c = float(o), float(h), float(l), float(c)
-        dt_local = datetime.fromtimestamp(int(timestamps[i]) + gmtoffset, tz=timezone.utc)
         ts_idx = pd.Timestamp(dt_local.replace(tzinfo=None)) if is_hourly else pd.Timestamp(dt_local.date())
         rows.append((ts_idx, o, h, l, c, float(v)))
 
