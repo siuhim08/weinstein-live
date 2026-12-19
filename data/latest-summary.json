@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-18 21:54 UTC",
+  "generated_utc": "2026-12-19 00:52 UTC",
   "markets": {
     "US": {
       "date": "2026-12-18",
@@ -11,12 +11,13 @@
         "3": 45,
         "4": 194
       },
-      "signals_total": 67,
-      "triggered": 2,
+      "signals_total": 68,
+      "triggered": 3,
       "pending": 65,
       "all_strong": 0,
       "triggered_tickers": [
         "CASY",
+        "NTAP",
         "VZ"
       ]
     },
