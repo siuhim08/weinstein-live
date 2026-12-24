@@ -1,20 +1,20 @@
 {
-  "generated_utc": "2026-12-24 01:50 UTC",
+  "generated_utc": "2026-12-24 21:53 UTC",
   "markets": {
     "US": {
-      "date": "2026-12-23",
-      "stage": 3,
+      "date": "2026-12-24",
+      "stage": 2,
       "members_scanned": 500,
       "stage_counts": {
-        "1": 69,
-        "2": 221,
+        "1": 71,
+        "2": 227,
         "3": 37,
-        "4": 173
+        "4": 165
       },
-      "signals_total": 107,
+      "signals_total": 115,
       "triggered": 3,
-      "pending": 104,
-      "all_strong": 0,
+      "pending": 112,
+      "all_strong": 42,
       "triggered_tickers": [
         "CASY",
         "NTAP",
@@ -22,52 +22,52 @@
       ]
     },
     "JP": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stage": 4,
       "members_scanned": 225,
       "stage_counts": {
-        "1": 25,
+        "1": 31,
         "2": 89,
-        "3": 10,
-        "4": 101
+        "3": 8,
+        "4": 97
       },
-      "signals_total": 41,
+      "signals_total": 44,
       "triggered": 0,
-      "pending": 41,
+      "pending": 44,
       "all_strong": 0,
       "triggered_tickers": []
     },
     "HK": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stage": 4,
       "members_scanned": 85,
       "stage_counts": {
-        "1": 12,
-        "2": 23,
+        "1": 13,
+        "2": 24,
         "3": 1,
-        "4": 49
+        "4": 47
       },
-      "signals_total": 17,
+      "signals_total": 19,
       "triggered": 1,
-      "pending": 16,
+      "pending": 18,
       "all_strong": 0,
       "triggered_tickers": [
         "0267.HK"
       ]
     },
     "KR": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stage": 4,
       "members_scanned": 200,
       "stage_counts": {
-        "1": 24,
+        "1": 22,
         "2": 16,
-        "3": 13,
-        "4": 147
+        "3": 12,
+        "4": 150
       },
-      "signals_total": 11,
+      "signals_total": 9,
       "triggered": 2,
-      "pending": 9,
+      "pending": 7,
       "all_strong": 0,
       "triggered_tickers": [
         "268280.KS",
@@ -75,18 +75,18 @@
       ]
     },
     "TW": {
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "stage": 4,
       "members_scanned": 115,
       "stage_counts": {
-        "1": 2,
-        "2": 25,
-        "3": 16,
-        "4": 72
+        "1": 3,
+        "2": 28,
+        "3": 21,
+        "4": 63
       },
-      "signals_total": 2,
+      "signals_total": 3,
       "triggered": 0,
-      "pending": 2,
+      "pending": 3,
       "all_strong": 0,
       "triggered_tickers": []
     }
