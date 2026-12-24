@@ -1,21 +1,22 @@
 {
-  "generated_utc": "2026-12-23 21:53 UTC",
+  "generated_utc": "2026-12-24 01:50 UTC",
   "markets": {
     "US": {
       "date": "2026-12-23",
       "stage": 3,
       "members_scanned": 500,
       "stage_counts": {
-        "1": 71,
-        "2": 220,
+        "1": 69,
+        "2": 221,
         "3": 37,
-        "4": 172
+        "4": 173
       },
-      "signals_total": 102,
-      "triggered": 2,
-      "pending": 100,
+      "signals_total": 107,
+      "triggered": 3,
+      "pending": 104,
       "all_strong": 0,
       "triggered_tickers": [
+        "CASY",
         "NTAP",
         "VZ"
       ]
