@@ -1,5 +1,5 @@
 {
-  "generated_utc": "2026-12-25 01:44 UTC",
+  "generated_utc": "2026-12-25 21:52 UTC",
   "markets": {
     "US": {
       "date": "2026-12-24",
@@ -22,18 +22,18 @@
       ]
     },
     "JP": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "stage": 4,
       "members_scanned": 225,
       "stage_counts": {
-        "1": 31,
-        "2": 89,
-        "3": 8,
-        "4": 97
+        "1": 29,
+        "2": 90,
+        "3": 6,
+        "4": 100
       },
-      "signals_total": 44,
+      "signals_total": 40,
       "triggered": 0,
-      "pending": 44,
+      "pending": 40,
       "all_strong": 0,
       "triggered_tickers": []
     },
