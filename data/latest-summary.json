@@ -1,19 +1,19 @@
 {
-  "generated_utc": "2026-12-31 01:54 UTC",
+  "generated_utc": "2026-12-31 21:53 UTC",
   "markets": {
     "US": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "stage": 3,
       "members_scanned": 500,
       "stage_counts": {
-        "1": 55,
-        "2": 223,
-        "3": 33,
-        "4": 189
+        "1": 44,
+        "2": 212,
+        "3": 42,
+        "4": 202
       },
-      "signals_total": 92,
+      "signals_total": 76,
       "triggered": 0,
-      "pending": 92,
+      "pending": 76,
       "all_strong": 0,
       "triggered_tickers": []
     },
@@ -38,18 +38,18 @@
       ]
     },
     "HK": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "stage": 4,
       "members_scanned": 85,
       "stage_counts": {
         "1": 13,
         "2": 24,
-        "3": 3,
-        "4": 45
+        "3": 2,
+        "4": 46
       },
-      "signals_total": 19,
+      "signals_total": 18,
       "triggered": 1,
-      "pending": 18,
+      "pending": 17,
       "all_strong": 0,
       "triggered_tickers": [
         "0836.HK"
@@ -72,20 +72,22 @@
       "triggered_tickers": []
     },
     "TW": {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "stage": 4,
       "members_scanned": 115,
       "stage_counts": {
-        "1": 1,
-        "2": 30,
-        "3": 16,
-        "4": 68
+        "1": 2,
+        "2": 29,
+        "3": 13,
+        "4": 71
       },
-      "signals_total": 6,
-      "triggered": 0,
-      "pending": 6,
+      "signals_total": 8,
+      "triggered": 1,
+      "pending": 7,
       "all_strong": 0,
-      "triggered_tickers": []
+      "triggered_tickers": [
+        "2474.TW"
+      ]
     }
   }
 }
