@@ -1,13 +1,13 @@
 {
-  "generated_utc": "2027-01-01 02:05 UTC",
+  "generated_utc": "2027-01-01 21:52 UTC",
   "markets": {
     "US": {
       "date": "2026-12-31",
       "stage": 3,
       "members_scanned": 500,
       "stage_counts": {
-        "1": 44,
-        "2": 212,
+        "1": 43,
+        "2": 213,
         "3": 42,
         "4": 202
       },
